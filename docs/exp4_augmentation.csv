@@ -1,0 +1,16 @@
+Class,F1_WithAug,F1_NoAug,Delta
+Astrocitoma,0.907,0.907,0.0
+Carcinoma,0.973,0.93,0.043
+Ependimoma,0.941,0.941,0.0
+Ganglioglioma,1.0,0.985,0.015
+Germinoma,0.954,0.952,0.001
+Glioblastoma,0.912,0.909,0.003
+Granuloma,0.944,0.971,-0.026
+Meduloblastoma,0.985,0.955,0.029
+Meningioma,0.924,0.891,0.033
+Neurocitoma,0.947,0.963,-0.016
+Normal,0.975,0.981,-0.006
+Oligodendroglioma,0.985,0.971,0.014
+Papiloma,0.932,0.971,-0.039
+Schwannoma,0.935,0.92,0.015
+Tuberculoma,0.818,0.866,-0.047

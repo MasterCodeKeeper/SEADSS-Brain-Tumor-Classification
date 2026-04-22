@@ -1,0 +1,776 @@
+path,label
+../data/processed/Meningioma/fg.jpeg,Meningioma
+../data/processed/Normal/2022-06-10 17_13_14-Normal MRI head - 3-years-old _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Meningioma/2022-05-30 16_59_12-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Oligodendroglioma/3a1d7539402ebcd1f4fcc86040930f_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Papiloma/2022-06-13 12_52_08-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Tuberculoma/5d43f9e70e04ba386cacb9ef9e87b1_big_gallery.jpg,Tuberculoma
+../data/processed/Normal/2022-06-13 09_38_19-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Astrocitoma/9355d15cf17eeed1382eee15afdb90_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/86941c27adc9d1ef903ad0bf0c551b_big_gallery.jpeg,Meningioma
+../data/processed/Schwannoma/ae0eecbede4bd5710fe4b83a259817_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/12310d24d848f707ed7674e5e3414b_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-28 11_01_14-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ependimoma/0b1410752fca26bd61b18ac95acad0_big_gallery.jpeg,Ependimoma
+../data/processed/Carcinoma/80._big_gallery.jpeg,Carcinoma
+../data/processed/Schwannoma/e0154dfef1d944ca75ab9f4f35b31f_big_gallery.jpeg,Schwannoma
+../data/processed/Schwannoma/3754f11538fbd2064310d05bf84c818579c99bfc7ef3275cbeb034669f7889bc_big_gallery.jpeg,Schwannoma
+../data/processed/Schwannoma/321d9f64c14582b1798e578fbefe5c_big_gallery.jpeg,Schwannoma
+../data/processed/Ependimoma/73c7a6d5cd132813aa32de7063b8ab_big_gallery.jpeg,Ependimoma
+../data/processed/Meningioma/2022-05-30 15_23_07-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Granuloma/aug_0045.jpg,Granuloma
+../data/processed/Astrocitoma/2bad4b8147082ea20f034118721271_big_gallery.jpeg,Astrocitoma
+../data/processed/Ganglioglioma/aug_0128.jpg,Ganglioglioma
+../data/processed/Meningioma/2ae11d46feb24944e47cc6736461f2_big_gallery.jpeg,Meningioma
+../data/processed/Meduloblastoma/aug_0003.jpg,Meduloblastoma
+../data/processed/Oligodendroglioma/37aa994384adba2e683251d21466ca_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Germinoma/2022-06-10 13_57_03-Pineal germinoma _ Radiology Case _ Radiopaedia.org.jpg,Germinoma
+../data/processed/Tuberculoma/f1dd9712c9eda13c0bf31be1f9dfe4_big_gallery.jpg,Tuberculoma
+../data/processed/Schwannoma/8d689c19737dbdd1b609d8a88208f3_big_gallery.jpg,Schwannoma
+../data/processed/Normal/2022-06-13 09_37_54-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Meduloblastoma/10._big_gallery.jpeg,Meduloblastoma
+../data/processed/Glioblastoma/2dd2628f9140b800edcad4183f7ae1_big_gallery.jpeg,Glioblastoma
+../data/processed/Ganglioglioma/aug_0010.jpg,Ganglioglioma
+../data/processed/Meningioma/2022-05-31 15_34_22-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Carcinoma/045f88e63fa8ee9e6f59150bb2cfc7_big_gallery.jpg,Carcinoma
+../data/processed/Neurocitoma/2022-06-06 10_27_13-Window.jpg,Neurocitoma
+../data/processed/Normal/8c0076174c8a7031570f864eaddc04_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/8ac92baf14eb41c7d6415e80d5afa6_big_gallery.jpeg,Astrocitoma
+../data/processed/Granuloma/aug_0130.jpg,Granuloma
+../data/processed/Glioblastoma/IMG-0003-00015_big_gallery.jpeg,Glioblastoma
+../data/processed/Neurocitoma/c39fc1a33bdfc913b884ad92725853_big_gallery.jpeg,Neurocitoma
+../data/processed/Ependimoma/aug_0023.jpg,Ependimoma
+../data/processed/Meningioma/3bc80e18ce2b0117d35111c3260059_big_gallery.jpeg,Meningioma
+../data/processed/Ganglioglioma/8bc1f87f7f1c3a5cf06536209d896a_big_gallery.jpg,Ganglioglioma
+../data/processed/Germinoma/301856fb1de25e80e4b8f0e2b2f8e0_big_gallery.jpeg,Germinoma
+../data/processed/Schwannoma/lkdf.jpeg,Schwannoma
+../data/processed/Meduloblastoma/5a3f9547e79ec88d4bd74c4e244cd7_big_gallery.jpg,Meduloblastoma
+../data/processed/Normal/c274da22b3b6fd097caf87f96f88ef_big_gallery.jpeg,Normal
+../data/processed/Ganglioglioma/aug_0126.jpg,Ganglioglioma
+../data/processed/Normal/beecf0ef37a69dda10fc53ac9e04da_big_gallery.jpeg,Normal
+../data/processed/Meningioma/fc10e5c14129d749a45cc419e17765_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/108_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/export--279557865_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/2022-05-30 17_07_06-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/2022-05-30 13_21_29-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Germinoma/aug_0037.jpg,Germinoma
+../data/processed/Oligodendroglioma/ed7d416bd199b6e04797383083fcd4_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Schwannoma/5749ef39bc3ded9ea40e39fed19bc1_big_gallery.jpeg,Schwannoma
+../data/processed/Tuberculoma/aug_0041.jpg,Tuberculoma
+../data/processed/Papiloma/91be036c9a23af10ed8cd6b1402abc_big_gallery.jpg,Papiloma
+../data/processed/Germinoma/aug_0090.jpg,Germinoma
+../data/processed/Normal/0c49e06c604a8d9d88ec4e24f70c75_big_gallery.jpeg,Normal
+../data/processed/Neurocitoma/2022-06-06 10_09_38-Window.jpg,Neurocitoma
+../data/processed/Neurocitoma/2022-06-06 10_11_22-Window.jpg,Neurocitoma
+../data/processed/Astrocitoma/astro_infraT (12).jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-28 10_46_51-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Normal/5b112f4fd9ab0666d7c6113062cffd_big_gallery.jpeg,Normal
+../data/processed/Germinoma/aug_0075.jpg,Germinoma
+../data/processed/Astrocitoma/3cd4a51d96453d0da7065ed5f6f8041c3a11b1d3ad04784c6b5d8b95c02e3f07_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-28 11_01_12-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Tuberculoma/aug_0035.jpg,Tuberculoma
+../data/processed/Astrocitoma/2585d4f77e807d071b1eda4c9c2efd_big_gallery.jpg,Astrocitoma
+../data/processed/Germinoma/61_big_gallery.jpeg,Germinoma
+../data/processed/Carcinoma/88._big_gallery.jpeg,Carcinoma
+../data/processed/Schwannoma/fb700d8d31df0a3000be0d64a8831dc44c1dc4f9bf91d1c1255e8d1712326b0d_big_gallery.jpeg,Schwannoma
+../data/processed/Meduloblastoma/77b23a89030202a6b4a8d05f8807d8_big_gallery.jpeg,Meduloblastoma
+../data/processed/Schwannoma/1abb0a3b4eba7c4277d93788404d1c220437db299b1706ee894a28e8fa601d4f_big_gallery.jpeg,Schwannoma
+../data/processed/Glioblastoma/3a012f9000ea6f118bff4e3ee21b7fef25789bc6c3b7af2e37c511aba8587ad0_big_gallery.jpeg,Glioblastoma
+../data/processed/Papiloma/2022-06-13 12_51_40-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Papiloma/2022-06-13 12_33_40-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Granuloma/aug_0089.jpg,Granuloma
+../data/processed/Ependimoma/aug_0009.jpg,Ependimoma
+../data/processed/Ependimoma/aug_0041.jpg,Ependimoma
+../data/processed/Meduloblastoma/aug_0001.jpg,Meduloblastoma
+../data/processed/Oligodendroglioma/e8238e1d994d99b5d828f260b83d24_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Glioblastoma/f4485ed1d0a1dbe3db16704b62c74cb3654a9717815db4c2179ead98790783a8_big_gallery.jpeg,Glioblastoma
+../data/processed/Germinoma/2b2ff71eb22a61bb9f7f141f5fd9f5_big_gallery.jpeg,Germinoma
+../data/processed/Glioblastoma/91fdac3697c2feaa49930a36c0914219d453c4c4cb0ddef8a5513c3ca04acc4a_big_gallery.jpeg,Glioblastoma
+../data/processed/Meduloblastoma/628e4db7ba1e9ab2779a849fb567c3e90df03bb876fe752442392ce0a502a70a_big_gallery.jpeg,Meduloblastoma
+../data/processed/Ganglioglioma/aug_0153.jpg,Ganglioglioma
+../data/processed/Carcinoma/lsdnk.jpeg,Carcinoma
+../data/processed/Neurocitoma/T1_AX_087_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/2022-05-30 15_18_03-Meningothelial meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Schwannoma/756d9f5c86aeb388c99ec290c7d4646e75954d2ba3acdb3d0e9b243082249c39_big_gallery.jpeg,Schwannoma
+../data/processed/Tuberculoma/87bccb31f2016f2cafb5f1b29be4a9_big_gallery.jpeg,Tuberculoma
+../data/processed/Schwannoma/8_big_gallery.jpeg,Schwannoma
+../data/processed/Neurocitoma/C_1-08_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/2022-06-06 10_27_24-Window.jpg,Neurocitoma
+../data/processed/Ganglioglioma/1.2.840.113619.2.80.3040119935.17384.1613989624.8_big_gallery.jpeg,Ganglioglioma
+../data/processed/Neurocitoma/e0966a0809b71fc274fe124407a7133a2b7e8afc430736771d0f035d2822a3c0_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/2022-06-07 13_30_00-Window.jpg,Astrocitoma
+../data/processed/Meningioma/2022-05-31 15_33_39-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/2022-05-30 17_07_09-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/faba0f299216204cb70826d1cee5bc_big_gallery.jpeg,Meningioma
+../data/processed/Neurocitoma/66795e2fc6404c923966fd4f901139c103b38426520714e790dbd86e518a1e2d_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/cd7737a0e7086f226545f46aa91347_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/2022-06-08 14_10_46-Window.jpg,Astrocitoma
+../data/processed/Astrocitoma/07c34681acdf740f472b5ef4c89405_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/111._big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/ea9bca4930de48628f60e0a5c2758b_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/astro_infraT (13).jpg,Astrocitoma
+../data/processed/Meduloblastoma/3c6395df24408fb5d7d2fbc297554b9f71b2e852a5df9f31c5877c707fe07b4e_big_gallery.jpeg,Meduloblastoma
+../data/processed/Papiloma/22cfcd2bfeeb2f5e9887706973ebfd_big_gallery.jpeg,Papiloma
+../data/processed/Granuloma/aug_0074.jpg,Granuloma
+../data/processed/Schwannoma/96_big_gallery.jpeg,Schwannoma
+../data/processed/Carcinoma/trdh6ye65yh.jpeg,Carcinoma
+../data/processed/Meningioma/67abeeb87dc9b27b76ae13895e1331_big_gallery.jpg,Meningioma
+../data/processed/Neurocitoma/8e6ea3bedacb258335237d4da36346d698c62b15bdab6941489446d78ac0c630_big_gallery.jpeg,Neurocitoma
+../data/processed/Meduloblastoma/335644a887bfb5edca7415bd4f9e1e62c60fe510cd3c3802fc33c321ff053252_big_gallery.jpeg,Meduloblastoma
+../data/processed/Astrocitoma/3cb4d3297725622308b79ef3cae91a_big_gallery.jpeg,Astrocitoma
+../data/processed/Granuloma/00bd904e2327a741c24d98532ec44f_big_gallery.jpeg,Granuloma
+../data/processed/Meningioma/172f421c2ca32f24e9fe158f34616b_big_gallery.jpeg,Meningioma
+../data/processed/Meduloblastoma/AxialT1C_37_big_gallery.jpeg,Meduloblastoma
+../data/processed/Tuberculoma/aug_0059.jpg,Tuberculoma
+../data/processed/Astrocitoma/d027322a1208e770cfede03c6e0f9e54a28864696b6fc4446f49aefb8299fff1_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/a82f002cf7340c0ef91570bc57d32a_big_gallery.jpg,Neurocitoma
+../data/processed/Schwannoma/2219fed4d6444d6968332f88dd7f06_big_gallery.jpg,Schwannoma
+../data/processed/Carcinoma/155._big_gallery.jpeg,Carcinoma
+../data/processed/Astrocitoma/astro_infraT (1).jpg,Astrocitoma
+../data/processed/Normal/0ccf3c967994229932b6894f010439_big_gallery.jpeg,Normal
+../data/processed/Tuberculoma/51._big_gallery.jpeg,Tuberculoma
+../data/processed/Astrocitoma/113_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-30 15_20_38-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/IMG-0012-00019_big_gallery.jpeg,Meningioma
+../data/processed/Neurocitoma/38ad07e03be833001760214caf67a5_big_gallery.jpeg,Neurocitoma
+../data/processed/Papiloma/193985e470e26a4bc1a82e75496382_big_gallery.jpeg,Papiloma
+../data/processed/Granuloma/aug_0106.jpg,Granuloma
+../data/processed/Normal/2022-06-13 09_38_44-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Schwannoma/59_big_gallery.jpeg,Schwannoma
+../data/processed/Meningioma/051233f251fba8afaca7e7f230b98d_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/2022-05-30 15_19_53-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/ac89541c3b18994189360bb90cf3c694e01ab39aa12c17bb3e192258cbb1f3ca_big_gallery.jpeg,Meningioma
+../data/processed/Schwannoma/0d320a3253450bb35edfed48e6df37_big_gallery.jpeg,Schwannoma
+../data/processed/Meningioma/2022-05-28 11_01_43-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/cced43e86eb0b883d6f904afa828e8_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/2022-05-28 10_58_38-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/8b6d61add0ead8ba8e4edb8509656d_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/astro_infraT (8).jpg,Astrocitoma
+../data/processed/Normal/4a3250a1f048e7c7dd584ad1aa0045_big_gallery.jpeg,Normal
+../data/processed/Meningioma/453885c9da76371b7cea20e5a9ab81_big_gallery.jpeg,Meningioma
+../data/processed/Normal/a48f59841786939472d26653f532e4_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/158c06b16914d216641ccae5b41c37_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/444cf22d2a01ba32759b9adece0db2_big_gallery.jpeg,Meningioma
+../data/processed/Tuberculoma/6d2abd6d62bd05ee1ac8ab05fa2cdd_big_gallery.jpeg,Tuberculoma
+../data/processed/Carcinoma/555555.jpeg,Carcinoma
+../data/processed/Normal/2db44bcfde8eec40b18f35bd1b05cd_big_gallery.jpeg,Normal
+../data/processed/Neurocitoma/2022-06-06 10_27_27-Window.jpg,Neurocitoma
+../data/processed/Astrocitoma/2022-06-08 14_08_24-Window.jpg,Astrocitoma
+../data/processed/Schwannoma/2ed5980780525133343a0322783c70_big_gallery.jpg,Schwannoma
+../data/processed/Oligodendroglioma/Anonymize.Seq9.Ser9.Img19_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Granuloma/aug_0123.jpg,Granuloma
+../data/processed/Granuloma/12c7c0f0d7213084f797d2e3cc5e73_big_gallery.jpeg,Granuloma
+../data/processed/Ependimoma/aug_0066.jpg,Ependimoma
+../data/processed/Tuberculoma/aug_0051.jpg,Tuberculoma
+../data/processed/Meduloblastoma/AxialT1C_33_big_gallery.jpeg,Meduloblastoma
+../data/processed/Astrocitoma/c8c756a353485e56119b9365b4eeb5_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/6d00eccecefe4bce136161cf6600c5_big_gallery.jpeg,Neurocitoma
+../data/processed/Meduloblastoma/45dc9205e0bc275a313392b7f48850_big_gallery.jpeg,Meduloblastoma
+../data/processed/Germinoma/2022-06-10 13_57_40-Pineal germinoma _ Radiology Case _ Radiopaedia.org.jpg,Germinoma
+../data/processed/Papiloma/2022-06-13 12_51_50-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Meningioma/2022-05-28 11_03_56-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Papiloma/export--2049457203_big_gallery.jpeg,Papiloma
+../data/processed/Ganglioglioma/aug_0180.jpg,Ganglioglioma
+../data/processed/Normal/cb32bfab7daf889ae19d7318b3fe91_big_gallery.jpeg,Normal
+../data/processed/Granuloma/aug_0119.jpg,Granuloma
+../data/processed/Meningioma/59e11668a1d73b5b5c8c9771d46331_big_gallery.jpg,Meningioma
+../data/processed/Meningioma/2022-05-28 10_58_05-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Schwannoma/c1dab80b51e5509f59c5fd91e5c2434b8c8af5b8a345a709c21c3463c8617ede_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/e5f6480fbd7d4de34999f88423b68b_big_gallery.jpeg,Astrocitoma
+../data/processed/Normal/ac9c3d6b52c1d7d7354aae03bf6d4f_big_gallery.jpeg,Normal
+../data/processed/Tuberculoma/48bd04e822781f6af66f99e32d3dc2_big_gallery.jpeg,Tuberculoma
+../data/processed/Meningioma/2022-05-30 17_07_17-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Schwannoma/69_big_gallery.jpeg,Schwannoma
+../data/processed/Oligodendroglioma/360f2e980e483e442fc4fd24b1b917ab4785d7bb123bd9549b2c6f82e47dc6e0_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Astrocitoma/10.jpeg,Astrocitoma
+../data/processed/Meningioma/0268b86dc78b0861e1b339ce9eb127_big_gallery.jpg,Meningioma
+../data/processed/Papiloma/2022-06-13 12_51_53-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Papiloma/2022-06-13 12_48_11-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Meduloblastoma/aug_0024.jpg,Meduloblastoma
+../data/processed/Astrocitoma/fe14d86f1fa361c2c812a92560fe46_big_gallery.jpg,Astrocitoma
+../data/processed/Meduloblastoma/aug_0045.jpg,Meduloblastoma
+../data/processed/Meningioma/9557f3677a6c40ada3b2e34b64dd1e_big_gallery.jpeg,Meningioma
+../data/processed/Ganglioglioma/aug_0037.jpg,Ganglioglioma
+../data/processed/Neurocitoma/c73c9520a7ef9b44ecdb7399c227ff_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/4f0027d9c605dc5bbd9e4ff4d81d90_big_gallery.jpeg,Meningioma
+../data/processed/Papiloma/2022-06-13 12_51_48-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Schwannoma/bd57c42d840e6730f60a3a0b35c98626338251b9d7898e00b3ca387a8935135c_big_gallery.jpeg,Schwannoma
+../data/processed/Ependimoma/5f876ee46dba63786b3bcf71193ff6_big_gallery.jpeg,Ependimoma
+../data/processed/Ganglioglioma/aug_0150.jpg,Ganglioglioma
+../data/processed/Neurocitoma/2022-06-06 10_27_28-Window.jpg,Neurocitoma
+../data/processed/Meningioma/2022-05-31 15_31_16-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Germinoma/aug_0038.jpg,Germinoma
+../data/processed/Germinoma/aug_0117.jpg,Germinoma
+../data/processed/Meningioma/2022-05-30 15_37_28-Suprasellar meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/d5942b6c882ca99bdd6f19951e4f3b_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/2022-05-31 15_32_40-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/a56500b3bbfc0555b15d2780fff093_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/6cca2f0216bba2d0e1998826161b44_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/aa7dbdbb98a6e0bf26f0174d6c94bb_big_gallery.jpeg,Astrocitoma
+../data/processed/Glioblastoma/d74bcc5637aa9ccecfc4539b400b3206e387426c63556d18d99404e0a5335dba_big_gallery.jpeg,Glioblastoma
+../data/processed/Papiloma/export--2049457209_big_gallery.jpeg,Papiloma
+../data/processed/Oligodendroglioma/63cf951a8ab48afee233edeff265eb_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Germinoma/503ebd94996e0ff664ba3de83be1f5_big_gallery.jpeg,Germinoma
+../data/processed/Germinoma/fc9ed04b593b7705272df54fd63214_big_gallery.jpg,Germinoma
+../data/processed/Meduloblastoma/aug_0025.jpg,Meduloblastoma
+../data/processed/Meningioma/2022-05-30 17_06_58-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Normal/39918895cb4e8adb76404cb6a8c31a_big_gallery.jpeg,Normal
+../data/processed/Ganglioglioma/d3616e86a0caf8caf3c332db80af74_big_gallery.jpg,Ganglioglioma
+../data/processed/Normal/8568e22318aa23d73fdf5b9b786b41_big_gallery.jpeg,Normal
+../data/processed/Ganglioglioma/aug_0066.jpg,Ganglioglioma
+../data/processed/Glioblastoma/0886758dafd278d96dd461c9cea6341bf7a71ff13c4448236a223ba0a96ecef9_big_gallery.jpeg,Glioblastoma
+../data/processed/Normal/bff61e3892609379342d2fb81ec39e_big_gallery.jpeg,Normal
+../data/processed/Meningioma/2022-05-30 15_10_56-Atypical meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Astrocitoma/49fedd0b4aadf0c647db73e8597b6af95730f86509b373b8f9a8c1852d213d89_big_gallery.jpeg,Astrocitoma
+../data/processed/Carcinoma/eherh.jpeg,Carcinoma
+../data/processed/Normal/f04b0d23b7c4fb03b3e7d09c641b7c_big_gallery.jpeg,Normal
+../data/processed/Meduloblastoma/AxialT1C_36_big_gallery.jpeg,Meduloblastoma
+../data/processed/Granuloma/499e77b9866d61048447f9c47a6f8c_big_gallery.jpeg,Granuloma
+../data/processed/Astrocitoma/044d8d9984902ca03e652a6f042c57_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/2022-06-07 13_31_14-Window.jpg,Astrocitoma
+../data/processed/Normal/2022-06-13 09_38_43-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Schwannoma/8c3ecba904c3422e4f288cc89b7299_big_gallery.jpg,Schwannoma
+../data/processed/Granuloma/aug_0002.jpg,Granuloma
+../data/processed/Neurocitoma/9031909cec1c4f39a87b59bd1006f0_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/T2_AX_21_big_gallery.jpeg,Neurocitoma
+../data/processed/Tuberculoma/f132bfdf20476efa7b6c990990dec1_big_gallery.jpeg,Tuberculoma
+../data/processed/Meningioma/804fdfb9a30d95703186c240396e58_big_gallery.jpeg,Meningioma
+../data/processed/Normal/4d2cab2574ff9c02462d33c7d63762_big_gallery.jpeg,Normal
+../data/processed/Normal/d5cf13e08f6d425f4a0c292c5a7d66_big_gallery.jpeg,Normal
+../data/processed/Ependimoma/caf5dfbaa18d829ebfe0359f5e9780_big_gallery.jpeg,Ependimoma
+../data/processed/Meningioma/8._big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/d829711980aca08af42b3d224a119219951e3577277637171f949ccf5289db44_big_gallery.jpeg,Astrocitoma
+../data/processed/Carcinoma/102._big_gallery.jpeg,Carcinoma
+../data/processed/Carcinoma/99._big_gallery.jpeg,Carcinoma
+../data/processed/Ependimoma/1eb5962b64fede91aa7daf2c7e8372_big_gallery.jpeg,Ependimoma
+../data/processed/Meduloblastoma/1c933dbe9a7e5d3a0395fda483855b_big_gallery.jpeg,Meduloblastoma
+../data/processed/Meningioma/2022-05-28 11_11_45-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Glioblastoma/ee67bba533ff3a89050131a8f2b575_big_gallery.jpeg,Glioblastoma
+../data/processed/Germinoma/fc6598107ca609265ef8278f2cb0e8_big_gallery.jpg,Germinoma
+../data/processed/Oligodendroglioma/7fe67b00955ee1174714c4e4fbd830f8e333617164da77d066c9f0527b9d8651_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Ependimoma/7898aff89ff712dc20b976771798af_big_gallery.jpg,Ependimoma
+../data/processed/Schwannoma/bc00307f5d3acaf83f9e735a71427a_big_gallery.jpeg,Schwannoma
+../data/processed/Oligodendroglioma/e188645ef1374a7307fc13c75dcfd5_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Neurocitoma/2022-06-06 10_27_19-Window.jpg,Neurocitoma
+../data/processed/Astrocitoma/d93e5c441bca25ae261ce83989326e_big_gallery.jpeg,Astrocitoma
+../data/processed/Ganglioglioma/aug_0176.jpg,Ganglioglioma
+../data/processed/Neurocitoma/2022-06-06 10_06_09-Window.jpg,Neurocitoma
+../data/processed/Ependimoma/79d9cc907fa27a5ed38b9c8c985345_big_gallery.jpeg,Ependimoma
+../data/processed/Papiloma/2022-06-13 12_51_41-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Germinoma/aug_0082.jpg,Germinoma
+../data/processed/Tuberculoma/16e7e26ea4c2cf15f1510822f39a76_big_gallery.jpeg,Tuberculoma
+../data/processed/Meningioma/6fe1674ab40c79fc55d5d207efa19a_big_gallery.jpeg,Meningioma
+../data/processed/Oligodendroglioma/608c77fa07cdfe9ba7e298a0ed1512_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Glioblastoma/aug_0011.jpg,Glioblastoma
+../data/processed/Normal/47b0cd34d521cd413b486df272cecf_big_gallery.jpeg,Normal
+../data/processed/Ependimoma/4d4cedf0bbe10b3c7b1674ea004368_big_gallery.jpeg,Ependimoma
+../data/processed/Normal/63f62b65e722e65b1dffa4b0e8db52_big_gallery.jpeg,Normal
+../data/processed/Schwannoma/d314956c6d0665bfc170db6ecb4d6fb1268fc4f40a2c2c949b678097b07ccf12_big_gallery.jpeg,Schwannoma
+../data/processed/Ganglioglioma/c076f5f695864d4290f9df948b57bd_big_gallery.jpg,Ganglioglioma
+../data/processed/Tuberculoma/56fef29faece0a48cbf0d884e576fe_big_gallery.jpeg,Tuberculoma
+../data/processed/Oligodendroglioma/f269b99918ec27918e2084e5a43bb7_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Glioblastoma/a82902a3ee8e2380482aa4759d7bed_big_gallery.jpeg,Glioblastoma
+../data/processed/Granuloma/aug_0110.jpg,Granuloma
+../data/processed/Neurocitoma/a3ffe7e9be7d99498998c4f11e575b_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/020869c16a505ae2aa04236636418a_big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/50bf7b3ff360e8769a7ce041d70407_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/116._big_gallery.jpeg,Oligodendroglioma
+../data/processed/Neurocitoma/e1c06fed820d8668b256eabbbf2dfc_big_gallery.jpeg,Neurocitoma
+../data/processed/Germinoma/aug_0014.jpg,Germinoma
+../data/processed/Normal/2fedf084f1b2e75d8aa8b6e5de55a2_big_gallery.jpeg,Normal
+../data/processed/Schwannoma/110_big_gallery.jpeg,Schwannoma
+../data/processed/Meduloblastoma/9._big_gallery.jpeg,Meduloblastoma
+../data/processed/Normal/2022-06-13 09_38_03-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Granuloma/2022-06-16 15_21_47-Calcified teflon granuloma _ Radiology Case _ Radiopaedia.org.jpg,Granuloma
+../data/processed/Granuloma/aug_0091.jpg,Granuloma
+../data/processed/Ganglioglioma/aug_0047.jpg,Ganglioglioma
+../data/processed/Normal/e63bc5f355d7f34e7fad561d84622c_big_gallery.jpeg,Normal
+../data/processed/Carcinoma/148._big_gallery.jpeg,Carcinoma
+../data/processed/Neurocitoma/2a413dc2ef78b26cc8b3108372a4e4_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/b803759b78a21991ea394ee1f79b5b_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/57b7e9f19961a186c402a02dfcc585_big_gallery.jpeg,Meningioma
+../data/processed/Tuberculoma/8f5b6271e6fc530bb154f82b818aad_big_gallery.jpeg,Tuberculoma
+../data/processed/Astrocitoma/63c2d3f0bc294a647794429bb8bd54_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/bed74ace8a68c95ff092f87fa3957c_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/79bbaa19d2493378778d95846a82a786678226b0bceeb2b190d3e2329c3167fa_big_gallery.jpeg,Meningioma
+../data/processed/Ganglioglioma/aug_0169.jpg,Ganglioglioma
+../data/processed/Ganglioglioma/aug_0119.jpg,Ganglioglioma
+../data/processed/Carcinoma/104._big_gallery.jpeg,Carcinoma
+../data/processed/Granuloma/ecf8926c258c834a2a0d777b38011d_big_gallery.jpeg,Granuloma
+../data/processed/Meningioma/6db163ad0ab494de004441a8c00be1_big_gallery.jpeg,Meningioma
+../data/processed/Tuberculoma/8._big_gallery.jpeg,Tuberculoma
+../data/processed/Meningioma/2022-05-30 15_19_54-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/T2_AX_24_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/c416ee317978c13025e3fe4a618595_big_gallery.jpeg,Meningioma
+../data/processed/Meduloblastoma/aug_0032.jpg,Meduloblastoma
+../data/processed/Tuberculoma/95._big_gallery.jpeg,Tuberculoma
+../data/processed/Normal/18b71fe99a6e2f44d5092860a60ee3_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/f481bbd18a960a4edeacecc0de07d6_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Astrocitoma/27e41019c9b6fcea84c7cd6c3b084a_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/03869ea0fd4a9c173ac47c656900d6_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/9d6e68876e621332e0a47e972c4cfd_big_gallery.jpg,Astrocitoma
+../data/processed/Neurocitoma/e9eafe8c9290f542598002819723bc_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/f8e362fc4e466f29dec486110115d6c2b432bab9a59c507926bf5fef1c5ac2cf_big_gallery.jpeg,Astrocitoma
+../data/processed/Glioblastoma/5214945b8b949934ce077d0da9380d6be7fd2518a1001f09bd9ea853e36f1c87_big_gallery.jpeg,Glioblastoma
+../data/processed/Astrocitoma/4fb1bf52b731b87d1f7ab15c3c7441_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/257e742536436df195a69d712dfcda_big_gallery.jpeg,Meningioma
+../data/processed/Oligodendroglioma/8a01c26ae3a1be8fd8fff0e2bb8ecb8ee78ac77c443aed0df76dded18c13059a_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Normal/192270b96fd39688ed166cb1640942_big_gallery.jpeg,Normal
+../data/processed/Meningioma/c514b1a2ac732fb711944fdb128887_big_gallery.jpg,Meningioma
+../data/processed/Carcinoma/dad48f65636382f44871a9027a54b43259f0df530c839a9af8f1f39ae8c4fd74_big_gallery.jpeg,Carcinoma
+../data/processed/Granuloma/aug_0070.jpg,Granuloma
+../data/processed/Neurocitoma/e01b51cf56bc173b767cbf0f991cec_big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/ebc47203bd41a6b2d98130de5af10f_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/2022-06-08 14_09_58-Window.jpg,Astrocitoma
+../data/processed/Tuberculoma/aug_0017.jpg,Tuberculoma
+../data/processed/Ependimoma/d0c11e91bb199e8691cc6cbe533e3c_big_gallery.jpeg,Ependimoma
+../data/processed/Meningioma/2022-05-28 10_58_03-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Normal/2022-06-13 09_37_53-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Astrocitoma/2022-06-08 14_08_58-Window.jpg,Astrocitoma
+../data/processed/Meningioma/69505bb2125a36519cda65ee9501a0_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/db3654f1d5b5574525cc17ea6606fa_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/e57ee7b7e9fb01a4fde9fbe8b58c65_big_gallery.jpeg,Astrocitoma
+../data/processed/Glioblastoma/IMG-0008-00015_big_gallery.jpeg,Glioblastoma
+../data/processed/Normal/f69ed03bb10130126d46c06356ff4a_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/91._big_gallery.jpeg,Oligodendroglioma
+../data/processed/Germinoma/2022-06-10 13_56_30-Pineal germinoma _ Radiology Case _ Radiopaedia.org.jpg,Germinoma
+../data/processed/Tuberculoma/aug_0077.jpg,Tuberculoma
+../data/processed/Meduloblastoma/aug_0044.jpg,Meduloblastoma
+../data/processed/Neurocitoma/T1FatSat-09_big_gallery.jpeg,Neurocitoma
+../data/processed/Meduloblastoma/ea3f7874e5fa0a05441b517130306a_big_gallery.jpeg,Meduloblastoma
+../data/processed/Meduloblastoma/AxialT1C_44_big_gallery.jpeg,Meduloblastoma
+../data/processed/Tuberculoma/68._big_gallery.jpeg,Tuberculoma
+../data/processed/Glioblastoma/77a50d4e73c2e88be3c83bc46ed5a89757641eaf5368d93e9bb0e1aeb751e9a7_big_gallery.jpeg,Glioblastoma
+../data/processed/Neurocitoma/68157294393dd062133b813a0abd8b_big_gallery.jpeg,Neurocitoma
+../data/processed/Carcinoma/71._big_geeewallery.jpeg,Carcinoma
+../data/processed/Tuberculoma/aug_0049.jpg,Tuberculoma
+../data/processed/Ependimoma/aug_0068.jpg,Ependimoma
+../data/processed/Meningioma/2022-05-30 15_11_09-Atypical meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/2022-06-06 10_27_33-Window.jpg,Neurocitoma
+../data/processed/Neurocitoma/67eb7924d2b313445d2dd997e16cde_big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/23c8918cecaaa069eb7323e9fe38b9_big_gallery.jpeg,Normal
+../data/processed/Normal/d59dbef5a66e706dfdbcce4bf699c0_big_gallery.jpeg,Normal
+../data/processed/Tuberculoma/4b9ca00042dbf14afea3cba62f3169_big_gallery.jpeg,Tuberculoma
+../data/processed/Normal/2022-06-13 09_38_30-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Schwannoma/70_big_gallery.jpeg,Schwannoma
+../data/processed/Meningioma/72525de169ec9b8e923029a964b1b5_big_gallery.jpeg,Meningioma
+../data/processed/Schwannoma/78_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/7679432a7d1ef9dfeb2911fe4b3888_big_gallery.jpeg,Astrocitoma
+../data/processed/Carcinoma/LENGS.jpeg,Carcinoma
+../data/processed/Ependimoma/aug_0060.jpg,Ependimoma
+../data/processed/Meningioma/78a273518f72f34c0ef4962fcd02ee_big_gallery.jpeg,Meningioma
+../data/processed/Meduloblastoma/aug_0005.jpg,Meduloblastoma
+../data/processed/Meduloblastoma/91e5b96e2800eb13413aafa0da88543d8a4ae8df8436b43174854d75aa3774b2_big_gallery.jpeg,Meduloblastoma
+../data/processed/Schwannoma/aa8d35e35d89803f9d499053bb62f3_big_gallery.jpg,Schwannoma
+../data/processed/Oligodendroglioma/e631a6382e6ba6b3bf1cf7dd9cf3b5_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Ganglioglioma/aug_0177.jpg,Ganglioglioma
+../data/processed/Astrocitoma/2022-06-08 14_10_02-Window.jpg,Astrocitoma
+../data/processed/Schwannoma/3cb1f5f5d88c61a2c727bbde66c642_big_gallery.jpg,Schwannoma
+../data/processed/Ganglioglioma/dsada.jpeg,Ganglioglioma
+../data/processed/Oligodendroglioma/ae0a42f588050a145a2fbd7f834416_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Schwannoma/61433209eb9e3fbbde953e7c76c1d5c619f9157f92055e639cfd423a08b73ba7_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/b74bb1db0477ca61b8b626226503cf_big_gallery.jpg,Astrocitoma
+../data/processed/Papiloma/d3fc4b505f49ed30fc39bda1239073_big_gallery.jpeg,Papiloma
+../data/processed/Schwannoma/1c26f2373fb0da3e25e10c6d96da57_big_gallery.jpeg,Schwannoma
+../data/processed/Meningioma/7e3402fc12800aab5f026d2906789f4e2afd854f5733e0d40c1f51db8818b8ed_big_gallery.jpeg,Meningioma
+../data/processed/Schwannoma/30bebe2dd1a7e462c6680325df7c02_big_gallery.jpg,Schwannoma
+../data/processed/Meningioma/5226142fdd75b1311298c13c4374b8_big_gallery.jpeg,Meningioma
+../data/processed/Schwannoma/f461fa9098a0e4d97c1dbbebed2a28923f088a95f9c64200b789e3d31f23951e_big_gallery.jpeg,Schwannoma
+../data/processed/Papiloma/9b2e6e8517abe0ceef03839d87ed66_big_gallery.jpeg,Papiloma
+../data/processed/Astrocitoma/72e75442b6f7715b74b3fcbe6e6d54_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/4dcde8c418d6ce337020b17fc9bd1452378e62208ff2b7dbc39d486a36829bd4_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/c0c4f2693f852284f42340268b1b92_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/c6675853b5af6655fa60aa06ed2f0f_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/T2-10_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/2d3848759b26e192176c52b21f2819_big_gallery.jpeg,Astrocitoma
+../data/processed/Ganglioglioma/7._big_gallery.jpeg,Ganglioglioma
+../data/processed/Schwannoma/5b1cc260b10f0b7ce76a299942495bedae29cc7009e4f0c39b0ce34cef7cdd96_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/c0bcfcad2d83661c11d9a537cbbccf_big_gallery.jpeg,Astrocitoma
+../data/processed/Germinoma/aug_0057.jpg,Germinoma
+../data/processed/Tuberculoma/aug_0021.jpg,Tuberculoma
+../data/processed/Meduloblastoma/aug_0056.jpg,Meduloblastoma
+../data/processed/Glioblastoma/2022-06-10 13_45_02-Glioblastoma NOS _ Radiology Case _ Radiopaedia.org.jpg,Glioblastoma
+../data/processed/Meduloblastoma/15eb14e73d0f8a02a969c23f81b74b0228dc39260cbd4221c75e36a2ef3ef3e4_big_gallery.jpeg,Meduloblastoma
+../data/processed/Ependimoma/52abfebaae427ec28777d323f44fdc_big_gallery.jpeg,Ependimoma
+../data/processed/Papiloma/2022-06-13 12_40_48-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Astrocitoma/6215aefd87bed6355d80f524778e92bca3cedb7796912205cab757dfa7448220_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-30 13_13_33-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/2022-05-30 15_21_04-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/c96bc494c270a2fb655b994c5861ff_big_gallery.jpeg,Meningioma
+../data/processed/Schwannoma/303d7a0c29b0241e95513f728872bd_big_gallery.jpg,Schwannoma
+../data/processed/Meningioma/12._big_gallery (1).jpeg,Meningioma
+../data/processed/Ependimoma/aug_0011.jpg,Ependimoma
+../data/processed/Schwannoma/8e05a2abeea2c697762de4b0fd36fd_big_gallery.jpg,Schwannoma
+../data/processed/Schwannoma/8ea87ee91a34b140ff6f43ed3fedbd_big_gallery.jpg,Schwannoma
+../data/processed/Normal/9f5804d2f56088029383620c817293_big_gallery.jpeg,Normal
+../data/processed/Meduloblastoma/aug_0088.jpg,Meduloblastoma
+../data/processed/Astrocitoma/2f6b2436a24115187558f72994e2ce_big_gallery.jpeg,Astrocitoma
+../data/processed/Normal/afefc4e506f4c97f8c0f05292c8551_big_gallery.jpeg,Normal
+../data/processed/Glioblastoma/171cab1b23a6d3a3f7ab25d4747bf3ae428abc3685acf79d42b79ba973a3caf5_big_gallery.jpeg,Glioblastoma
+../data/processed/Papiloma/052ed783fe21a513f058d2bed44d32_big_gallery.jpeg,Papiloma
+../data/processed/Astrocitoma/26_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/a201ca3f0d6f02f19e6f5584fd5094_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-30 13_16_34-Microcystic meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Carcinoma/2022-06-09 14_09_47-Window.jpg,Carcinoma
+../data/processed/Astrocitoma/2022-06-07 13_31_18-Window.jpg,Astrocitoma
+../data/processed/Germinoma/dfea22fa2dc9502208999cb3aa9467_big_gallery.jpeg,Germinoma
+../data/processed/Schwannoma/1bb4a9c5db6adfe3604eaf5abf38a17f42f5ad1cca6eb665b7611a5f9f8aed0d_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/fd67370e8eef35b1cfdc7e943e39b6_big_gallery.jpeg,Astrocitoma
+../data/processed/Meduloblastoma/AxialT1NC34_big_gallery.jpeg,Meduloblastoma
+../data/processed/Carcinoma/78._big_galleslsry.jpeg,Carcinoma
+../data/processed/Glioblastoma/aug_0001.jpg,Glioblastoma
+../data/processed/Normal/cbba53364a43e7e63914ad0269cae4_big_gallery.jpeg,Normal
+../data/processed/Papiloma/downloaded_image20211019-1658-oty3k5_big_gallery.jpeg,Papiloma
+../data/processed/Papiloma/export--2049457169_big_gallery.jpeg,Papiloma
+../data/processed/Oligodendroglioma/ee2c1fab7e7773ae5d0ae56245b5286e113f7b7f9eb3e55d9b9638972374c39b_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Carcinoma/95._big_gallery.jpeg,Carcinoma
+../data/processed/Normal/2022-06-13 09_38_31-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Astrocitoma/IMG-0010-00012_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/fac237314b6b9d451ae917ad4183ad_big_gallery.jpeg,Meningioma
+../data/processed/Germinoma/aug_0027.jpg,Germinoma
+../data/processed/Papiloma/export--2049457204_big_gallery.jpeg,Papiloma
+../data/processed/Tuberculoma/0e655f85d0db8f461a7665592253da_big_gallery.jpeg,Tuberculoma
+../data/processed/Meningioma/402e4fcd6fe8b38cf0e923b6aaf652_big_gallery.jpeg,Meningioma
+../data/processed/Oligodendroglioma/ldfkn.jpeg,Oligodendroglioma
+../data/processed/Normal/0b1affd66c5d9b629636d9a194a51a_big_gallery.jpeg,Normal
+../data/processed/Meningioma/2022-05-28 10_46_03-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/0b71ec6d838d499c318649a2fcec88_big_gallery.jpeg,Meningioma
+../data/processed/Tuberculoma/f208bfdc71cac60e46a2abe3ca8c9d_big_gallery.jpeg,Tuberculoma
+../data/processed/Schwannoma/36e5ff718b84d115f184262b9f4019_big_gallery.jpeg,Schwannoma
+../data/processed/Carcinoma/120._big_gallery.jpeg,Carcinoma
+../data/processed/Meningioma/2022-05-30 15_43_32-Atypical meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/cb9b6403afc4ec02bf62e5d640ca8a_big_gallery.jpg,Neurocitoma
+../data/processed/Oligodendroglioma/0efd61cbc159d7be3662497027e154_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Meningioma/2022-05-28 10_58_01-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Normal/72faa57755055c3011a32448141322_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/da4b5a7eaa32abcceb757ca85597c3b4d0adc63584d214e4721ed2e7c8154082_big_gallery.jpeg,Astrocitoma
+../data/processed/Ependimoma/6cdbe0b8c0b17eb7d02bfbb88b704b_big_gallery.jpg,Ependimoma
+../data/processed/Ganglioglioma/aug_0101.jpg,Ganglioglioma
+../data/processed/Meningioma/2022-05-28 11_11_38-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ependimoma/aug_0001.jpg,Ependimoma
+../data/processed/Carcinoma/6he5ert.jpeg,Carcinoma
+../data/processed/Glioblastoma/f5e45a11633a611d9190f9564ecb3f9d01686b7dd25b0d9628dd12d2d909310b_big_gallery.jpeg,Glioblastoma
+../data/processed/Schwannoma/52_big_gallery.jpeg,Schwannoma
+../data/processed/Granuloma/aug_0128.jpg,Granuloma
+../data/processed/Meningioma/360bfbbaa0785d79d06c3a11e2229a_big_gallery.jpeg,Meningioma
+../data/processed/Carcinoma/2022-06-09 14_11_12-Window.jpg,Carcinoma
+../data/processed/Meduloblastoma/637e11a43e64d6dd8447e2c9b8e335ceae159eea467471f1cb6d6f15f079b261_big_gallery.jpeg,Meduloblastoma
+../data/processed/Astrocitoma/454ae9b46bd8645d75625743ceddec_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/3488c4d95d38d448733ac682005377_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/2022-06-07 13_46_27-Window.jpg,Astrocitoma
+../data/processed/Astrocitoma/a245bfec122c73bbf3574213dfc0858cceb9833a885311a808d49c6c4929330f_big_gallery.jpeg,Astrocitoma
+../data/processed/Carcinoma/91._big_[wgallery.jpeg,Carcinoma
+../data/processed/Ganglioglioma/aug_0089.jpg,Ganglioglioma
+../data/processed/Astrocitoma/1.jpeg,Astrocitoma
+../data/processed/Ganglioglioma/aug_0007.jpg,Ganglioglioma
+../data/processed/Meningioma/867372a4003ffc84eb363d535caf24_big_gallery.jpeg,Meningioma
+../data/processed/Ganglioglioma/aug_0144.jpg,Ganglioglioma
+../data/processed/Meningioma/cfa57b713f222465bfa742a78a9409_big_gallery.jpg,Meningioma
+../data/processed/Ganglioglioma/aug_0018.jpg,Ganglioglioma
+../data/processed/Granuloma/df3c35a68948f03014f6d1aafc3fd2_big_gallery.jpeg,Granuloma
+../data/processed/Neurocitoma/cca2c0f24328f8ffe7a43685c1996b_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/9cc218d5512886b25e83c2b496f8c3_big_gallery.jpeg,Astrocitoma
+../data/processed/Carcinoma/s.jpeg,Carcinoma
+../data/processed/Tuberculoma/aug_0012.jpg,Tuberculoma
+../data/processed/Neurocitoma/f119acc12de9380a6765d65eeb8dce_big_gallery.jpg,Neurocitoma
+../data/processed/Schwannoma/7ec764c29a3e21469754fe1b57430688899cfbf61558fd71d72b2b5e249f955c_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/IM0011_big_gallery.jpeg,Astrocitoma
+../data/processed/Granuloma/aug_0118.jpg,Granuloma
+../data/processed/Normal/de751b98390d095a558b76f67cf0c6_big_gallery.jpeg,Normal
+../data/processed/Normal/3832acedd1376884366babf3bc050b_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/c6609544d4d3bd77a237f30aa6ec43_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Normal/b40212fe713b6abe6d63ddda4b1130_big_gallery.jpeg,Normal
+../data/processed/Granuloma/3714c7deb05a456a2b95a4289aefb3_big_gallery.jpeg,Granuloma
+../data/processed/Schwannoma/c663ad9b0974774d25df79cc442ec743e4ea1a4d3303da550e4212cd5a36e515_big_gallery.jpeg,Schwannoma
+../data/processed/Granuloma/b3b3afc2943a757a61b6fbb46e583f_big_gallery.jpeg,Granuloma
+../data/processed/Granuloma/aug_0085.jpg,Granuloma
+../data/processed/Meningioma/6eb3a7e52620dff5c1d4a78460d7db_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/45d804cd432a3ca7d08533b8fe4be1_big_gallery.jpeg,Astrocitoma
+../data/processed/Schwannoma/2543e7f4f4a36d418904a281f8d1eb887bdfb201e1fec8419a62b8e93b0895f2_big_gallery.jpeg,Schwannoma
+../data/processed/Glioblastoma/44d0f14c17471ed28a67916fdf8a9854d109db7aa21977571c320313a3922894_big_gallery.jpeg,Glioblastoma
+../data/processed/Ependimoma/3bcaf4734d3e6abd2b409888d1cce0_big_gallery.jpeg,Ependimoma
+../data/processed/Astrocitoma/export--689458602_big_gallery.jpeg,Astrocitoma
+../data/processed/Glioblastoma/IMG-0009-00014_big_gallery.jpeg,Glioblastoma
+../data/processed/Germinoma/2022-06-10 13_55_57-Pineal germinoma _ Radiology Case _ Radiopaedia.org.jpg,Germinoma
+../data/processed/Glioblastoma/8a1f0a86dbcf6430e22dc6d36bb64d_big_gallery.jpeg,Glioblastoma
+../data/processed/Glioblastoma/aug_0014.jpg,Glioblastoma
+../data/processed/Ependimoma/c4910a0312cd2ae1e2b971835665ea_big_gallery.jpeg,Ependimoma
+../data/processed/Ependimoma/aug_0067.jpg,Ependimoma
+../data/processed/Schwannoma/e78d3536a5d89da489a48d75cab61e_big_gallery.jpg,Schwannoma
+../data/processed/Normal/7d12744c038ddcf4c6db7a2797f7a8_big_gallery.jpeg,Normal
+../data/processed/Meduloblastoma/9b82f7a5b12ede55b3c4eb6861ecd5_big_gallery.jpeg,Meduloblastoma
+../data/processed/Schwannoma/77_big_gallery.jpeg,Schwannoma
+../data/processed/Ependimoma/9c0cac4134f10608d6b8c1c96b9cf9_big_gallery.jpg,Ependimoma
+../data/processed/Normal/c978ef31d96441f7f3cf88eb3fa32c_big_gallery.jpeg,Normal
+../data/processed/Normal/dd3c02de4885fa70c86332ee57569e_big_gallery.jpeg,Normal
+../data/processed/Normal/d21718836b7ae9025f3ef27e2452f5_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/5baeb1bc2fd4671bb265f2b45ef709_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/2022-05-30 15_25_51-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Glioblastoma/529aeb86c8a3d26a8282b5b5fa5d8c935d8bf9f097e2a96479232f4e62e5593e_big_gallery.jpeg,Glioblastoma
+../data/processed/Granuloma/aug_0060.jpg,Granuloma
+../data/processed/Oligodendroglioma/5f46940586404f4340f55b01df9a45_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Astrocitoma/53199be6e80adac8bd71863008270d802cf54436f31bc5020a2cc27698359417_big_gallery.jpeg,Astrocitoma
+../data/processed/Schwannoma/80_big_gallery.jpeg,Schwannoma
+../data/processed/Germinoma/aug_0083.jpg,Germinoma
+../data/processed/Carcinoma/764049bf2e522c828096182e16825f_big_gallery.jpg,Carcinoma
+../data/processed/Carcinoma/74._big_sdgallery.jpeg,Carcinoma
+../data/processed/Normal/45e2f9fb02bb502ef08e75cd578b36_big_gallery.jpeg,Normal
+../data/processed/Normal/2022-06-10 17_13_21-Normal MRI head - 3-years-old _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Ganglioglioma/aug_0151.jpg,Ganglioglioma
+../data/processed/Meningioma/2022-05-28 11_02_20-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Papiloma/7d4ae80fb1568c36c21f994758b67c_big_gallery.jpg,Papiloma
+../data/processed/Normal/28536853371debcc47f80acbcde995_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/6abb1b4112b0ca51df8af798656dc7_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Meningioma/7e3985615e63d4632ddc102d023d2e_big_gallery.jpeg,Meningioma
+../data/processed/Granuloma/d18b1f1ffedfa62ce408ab5587a27f_big_gallery.jpeg,Granuloma
+../data/processed/Neurocitoma/2022-06-06 10_27_18-Window.jpg,Neurocitoma
+../data/processed/Neurocitoma/ed2c51f3d3fecb9220090ada67fd43_big_gallery.jpeg,Neurocitoma
+../data/processed/Glioblastoma/35154d73fd6c8d372fc1bda30cbc87_big_gallery.jpeg,Glioblastoma
+../data/processed/Normal/fdffa3aa06bcd0d7445d1da35a9ef7_big_gallery.jpeg,Normal
+../data/processed/Granuloma/35f600d508058e6163302e01aaa9c0_big_gallery.jpeg,Granuloma
+../data/processed/Meningioma/2022-05-30 15_19_55-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ganglioglioma/aug_0004.jpg,Ganglioglioma
+../data/processed/Meningioma/7d9b971db8922a56ce01b9e14c95bc_big_gallery.jpeg,Meningioma
+../data/processed/Neurocitoma/T2_AX_27_big_gallery.jpeg,Neurocitoma
+../data/processed/Papiloma/81f4a38e29e489d54dcffe46d31402_big_gallery.jpeg,Papiloma
+../data/processed/Meningioma/2022-05-30 15_14_28-Atypical meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Papiloma/c526a3b49dff0142152873b1c4a60f_big_gallery.jpeg,Papiloma
+../data/processed/Carcinoma/75._big_galfglery.jpeg,Carcinoma
+../data/processed/Meningioma/2022-05-30 17_01_49-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Germinoma/aug_0095.jpg,Germinoma
+../data/processed/Ganglioglioma/aug_0038.jpg,Ganglioglioma
+../data/processed/Schwannoma/f8de4dfe625652a9910580cb6f5bf5cb6a7da926cc250bfa8d437b6721ead30e_big_gallery.jpeg,Schwannoma
+../data/processed/Papiloma/2022-06-13 12_48_45-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Tuberculoma/aug_0037.jpg,Tuberculoma
+../data/processed/Meningioma/7ff5cb76c7ce528807f0be05807209_big_gallery.jpeg,Meningioma
+../data/processed/Germinoma/a72bb8c781b78500355f20f48d7f60_big_gallery.jpeg,Germinoma
+../data/processed/Meningioma/e6df77f0f9471eace7ddb63c0fc99f_big_gallery.jpeg,Meningioma
+../data/processed/Germinoma/aug_0058.jpg,Germinoma
+../data/processed/Meningioma/2022-05-30 15_31_47-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ependimoma/d9a7dfd2b6c3e6d341dc6b010479e5_big_gallery.jpg,Ependimoma
+../data/processed/Meduloblastoma/5b91f92730c2b846fd7cb6c2be8670fe8d803b0e85ad4b22379f5927f70a27e2_big_gallery.jpeg,Meduloblastoma
+../data/processed/Neurocitoma/5b426a9196261cab3978154e5a13dc_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/f294f85e5b55f22581cea026d0deb2361af3c594d0187915465ee240d64985c4_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/2022-05-30 17_07_24-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Granuloma/aug_0063.jpg,Granuloma
+../data/processed/Meningioma/5425717e42e28d1f49581c9df56b6c_big_gallery.jpeg,Meningioma
+../data/processed/Neurocitoma/T1_C__AX_115_big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/3ce3f66fb744a27d1aa165bc2306e6_big_gallery.jpeg,Normal
+../data/processed/Neurocitoma/44d1c23b175b94019e89ce2ff4766ec6f0abf31e63755c91df067b4e7fa0e48e_big_gallery.jpeg,Neurocitoma
+../data/processed/Meningioma/2022-05-28 10_58_32-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Germinoma/aug_0101.jpg,Germinoma
+../data/processed/Schwannoma/5bb11809a18c5e2e326120ed21471c_big_gallery.jpeg,Schwannoma
+../data/processed/Schwannoma/e1f30698eca9c1829acf08bde1b251eaeea7c2cb46a7e4be3e976cca53ee6e9c_big_gallery.jpeg,Schwannoma
+../data/processed/Glioblastoma/IMG-0009-00015_big_gallery.jpeg,Glioblastoma
+../data/processed/Meningioma/2022-05-30 15_31_57-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Normal/4365ad5cb1e353c6fc42120524ecd1_big_gallery.jpeg,Normal
+../data/processed/Granuloma/aug_0129.jpg,Granuloma
+../data/processed/Ependimoma/aug_0039.jpg,Ependimoma
+../data/processed/Normal/7cb88cce9ccde37d23fc76fc1719e2_big_gallery.jpeg,Normal
+../data/processed/Papiloma/2022-06-13 12_40_18-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Meningioma/2022-05-31 15_42_28-Pineal region meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/edf12ff9ad6bcca621ef32b68655f4_big_gallery.jpg,Meningioma
+../data/processed/Meningioma/2022-05-30 15_20_54-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Schwannoma/3c21faa51685881617c552b13d4660_big_gallery.jpeg,Schwannoma
+../data/processed/Normal/3e7ea84b812afc105281443156629b_big_gallery.jpeg,Normal
+../data/processed/Neurocitoma/2022-06-06 10_27_00-Window.jpg,Neurocitoma
+../data/processed/Normal/2022-06-13 09_38_46-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Astrocitoma/299d84ca3a112c4c6f2693349517a7_big_gallery.jpeg,Astrocitoma
+../data/processed/Papiloma/2022-06-13 12_40_50-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Astrocitoma/73082ac83de2860c834bd511bab9a3_big_gallery.jpeg,Astrocitoma
+../data/processed/Tuberculoma/aug_0070.jpg,Tuberculoma
+../data/processed/Meningioma/2022-05-30 15_31_15-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Normal/cc071f455de21d1fc8572a9bcc7cff_big_gallery.jpeg,Normal
+../data/processed/Schwannoma/7499fa783ef5824970e2ba17010536_big_gallery.jpeg,Schwannoma
+../data/processed/Oligodendroglioma/a47ec16b7754465e85c1dc8f5866cf_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Schwannoma/101_big_gallery.jpeg,Schwannoma
+../data/processed/Germinoma/aug_0010.jpg,Germinoma
+../data/processed/Granuloma/aug_0145.jpg,Granuloma
+../data/processed/Glioblastoma/IMG-0008-00016_big_gallery.jpeg,Glioblastoma
+../data/processed/Oligodendroglioma/7a263acaaaa58ad76bc56bc409410a_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Astrocitoma/94_big_gallery.jpeg,Astrocitoma
+../data/processed/Carcinoma/SLMG.jpeg,Carcinoma
+../data/processed/Astrocitoma/IMG-0007-00010_big_gallery.jpeg,Astrocitoma
+../data/processed/Normal/4dfc2b0b80281fd38a33fede26e5a6_big_gallery.jpeg,Normal
+../data/processed/Normal/d5462ac5fe2272485867473468c9ff_big_gallery.jpeg,Normal
+../data/processed/Schwannoma/2416b4919c8e604bed740d14554e7403ea633b90b786ead8fbbb042b9c01cf6b_big_gallery.jpeg,Schwannoma
+../data/processed/Ependimoma/aug_0045.jpg,Ependimoma
+../data/processed/Meningioma/2022-05-30 13_18_15-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/2022-05-28 10_58_36-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Carcinoma/SDLKVN.jpeg,Carcinoma
+../data/processed/Astrocitoma/e8d3ef60e72360826d790e9e0a3c6cbc55837f343f642b2f6d2cef704e26e46e_big_gallery.jpeg,Astrocitoma
+../data/processed/Germinoma/aug_0107.jpg,Germinoma
+../data/processed/Carcinoma/SDKLNG.jpeg,Carcinoma
+../data/processed/Meningioma/2022-05-30 15_21_08-Angiomatous meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Oligodendroglioma/6ae897029200a320bfe5fe1f94c4c8386c16be58ce8cce55bb6c52d8be62b8f8_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Astrocitoma/446c6e6d53cbc514f9f4b51697fabb_big_gallery.jpeg,Astrocitoma
+../data/processed/Normal/2022-06-10 17_12_33-Normal MRI head - 3-years-old _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Papiloma/export--2049457208_big_gallery.jpeg,Papiloma
+../data/processed/Schwannoma/9d1d18aef97e40792de3bd36192a53_big_gallery.jpeg,Schwannoma
+../data/processed/Glioblastoma/c5e16d39e391a030fc692304acf50f_big_gallery.jpeg,Glioblastoma
+../data/processed/Schwannoma/73906ba46923ab578d30b72c3b3d8b_big_gallery.jpeg,Schwannoma
+../data/processed/Normal/b8c73556e7fa939dddb55e535af190_big_gallery.jpeg,Normal
+../data/processed/Normal/76015abe5a13564be9eba6379e652e_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/62c10be0d92169773fc3dd7c835695_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Oligodendroglioma/9419968c91f2d0b710720a41cf7780_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Meduloblastoma/90a3e0f9853f08d3f985c454d5fb46_big_gallery.jpg,Meduloblastoma
+../data/processed/Meningioma/2022-05-28 10_55_14-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/T1_AX_086_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/T2_AX_19_big_gallery.jpeg,Neurocitoma
+../data/processed/Schwannoma/56_big_gallery.jpeg,Schwannoma
+../data/processed/Schwannoma/5b4d3e7dbc8b39d249c65fb41053fd_big_gallery.jpg,Schwannoma
+../data/processed/Meningioma/88496311066bcc610e1e676ea29f97_big_gallery.jpeg,Meningioma
+../data/processed/Oligodendroglioma/d94ce21f62eed49a76831d4fa7a86c_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Neurocitoma/T1_C__AX_104_big_gallery.jpeg,Neurocitoma
+../data/processed/Glioblastoma/ed0c0ad13e1abf386e3c80e0210458_big_gallery.jpeg,Glioblastoma
+../data/processed/Germinoma/aug_0028.jpg,Germinoma
+../data/processed/Astrocitoma/93_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/cdce52f3797e0f687bee4005b89aff_big_gallery.jpeg,Astrocitoma
+../data/processed/Meningioma/6dd70750a48772b0d1eec08713aca6_big_gallery.jpg,Meningioma
+../data/processed/Neurocitoma/2022-06-06 10_11_19-Window.jpg,Neurocitoma
+../data/processed/Normal/b45e6353b754b2e53a7260ac73cdff_big_gallery.jpeg,Normal
+../data/processed/Glioblastoma/7156558094c908d10b4809d20dcfe9_big_gallery.jpeg,Glioblastoma
+../data/processed/Schwannoma/7_big_gallery.jpeg,Schwannoma
+../data/processed/Papiloma/dfslkn.jpeg,Papiloma
+../data/processed/Meningioma/2022-05-30 13_13_31-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ganglioglioma/aug_0181.jpg,Ganglioglioma
+../data/processed/Neurocitoma/da39eaf9dd52ad01d6e00ed916bfe9_big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/0f43646be8dd8f9efff0daae7fed67_big_gallery.jpeg,Normal
+../data/processed/Meningioma/2022-05-30 16_59_13-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Schwannoma/113_big_gallery.jpeg,Schwannoma
+../data/processed/Schwannoma/1d5b477de58cb5ee5c4b1a1753b4b8_big_gallery.jpeg,Schwannoma
+../data/processed/Ependimoma/aug_0012.jpg,Ependimoma
+../data/processed/Neurocitoma/f8495126419f4d79d8b5661d265f5d_big_gallery.jpeg,Neurocitoma
+../data/processed/Schwannoma/050e9aa41f291aa687659dd739769a543f79c7483ad54085221663f610a309ff_big_gallery.jpeg,Schwannoma
+../data/processed/Normal/4c3ebfe39ef09540274c7c9ed51cd6_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/bf8f3c551b1ea018cd2446465f615a_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Neurocitoma/115._big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/706669e0a0dfa4b1ad2e100718cd67_big_gallery.jpeg,Astrocitoma
+../data/processed/Glioblastoma/2022-06-10 13_43_54-Glioblastoma NOS _ Radiology Case _ Radiopaedia.org.jpg,Glioblastoma
+../data/processed/Meningioma/e3c2e6728697f6269cddb65e9b7c1f_big_gallery.jpeg,Meningioma
+../data/processed/Carcinoma/151._big_gallery.jpeg,Carcinoma
+../data/processed/Meningioma/2022-05-30 16_59_52-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Germinoma/aug_0043.jpg,Germinoma
+../data/processed/Meningioma/2022-05-28 10_56_16-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/2022-05-28 11_11_42-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Tuberculoma/d4bfc3b8352f11d35d509fb1103175_big_gallery.jpeg,Tuberculoma
+../data/processed/Normal/12e4e07ebc568b911ed1ef35fc396e_big_gallery.jpeg,Normal
+../data/processed/Oligodendroglioma/f0178120f4db6b65f117c6b79506eb_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Granuloma/aug_0004.jpg,Granuloma
+../data/processed/Oligodendroglioma/017_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Meningioma/2022-05-28 10_55_09-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Astrocitoma/d2975582193f17c4832270cf3659353c37ff2e2074edb5708dc527ce4d6bcc78_big_gallery.jpeg,Astrocitoma
+../data/processed/Granuloma/4b09114b5492d7a6339b1310926f26_big_gallery.jpeg,Granuloma
+../data/processed/Neurocitoma/2022-06-06 10_27_36-Window.jpg,Neurocitoma
+../data/processed/Ganglioglioma/200c5a0516930e8ac1db5789046622_big_gallery.jpg,Ganglioglioma
+../data/processed/Ependimoma/4e16788043e7adfc35f8563e346224_big_gallery.jpg,Ependimoma
+../data/processed/Meningioma/2022-05-30 15_22_52-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ependimoma/aug_0020.jpg,Ependimoma
+../data/processed/Carcinoma/160._big_gallery.jpeg,Carcinoma
+../data/processed/Astrocitoma/b4cd3a4cfee5edf10bbb991b3ad861_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/a8c010b9b375c25e7b0ca21ff867ba4ee9ef5bb0399f0a5eabc2736e648e1f62_big_gallery.jpeg,Neurocitoma
+../data/processed/Neurocitoma/T1_AX_088_big_gallery.jpeg,Neurocitoma
+../data/processed/Astrocitoma/af2875f6ba23ceb22801fc8147ee5b_big_gallery.jpg,Astrocitoma
+../data/processed/Schwannoma/a43cbaa55a55e74056333446e2546f_big_gallery.jpg,Schwannoma
+../data/processed/Meningioma/f3c01169216ae934a5b6017478ea024933ddf0dd5d9494eb178dbcd864154532_big_gallery.jpeg,Meningioma
+../data/processed/Papiloma/downloaded_image20211019-1662-prdw00_big_gallery.jpeg,Papiloma
+../data/processed/Meningioma/dkjgr.jpeg,Meningioma
+../data/processed/Schwannoma/68_big_gallery.jpeg,Schwannoma
+../data/processed/Neurocitoma/65c765a12709e2121e7bdbd0692202_big_gallery.jpeg,Neurocitoma
+../data/processed/Granuloma/aug_0023.jpg,Granuloma
+../data/processed/Neurocitoma/b577fb6a2d94ce62b42ee688802452_big_gallery.jpeg,Neurocitoma
+../data/processed/Tuberculoma/lknfg.jpeg,Tuberculoma
+../data/processed/Astrocitoma/IMG-0007-00011_big_gallery.jpeg,Astrocitoma
+../data/processed/Schwannoma/3804190b2d701206aa2132441cef6fa000926050c53ec118b32a021364b05ebc_big_gallery.jpeg,Schwannoma
+../data/processed/Glioblastoma/1413c9d160ccda638983d4067eb65c_big_gallery.jpeg,Glioblastoma
+../data/processed/Astrocitoma/2022-06-07 13_31_21-Window.jpg,Astrocitoma
+../data/processed/Schwannoma/b094ceb61c96ea005979ed9210ab77_big_gallery.jpg,Schwannoma
+../data/processed/Meningioma/7f204e475ba3760bca526c3edb82aa_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/cc1506b643d85fe785c300c0efa9e1_big_gallery.jpeg,Meningioma
+../data/processed/Papiloma/3d34aed1a61900211f8379a721ca7d_big_gallery.jpeg,Papiloma
+../data/processed/Normal/0c04a1f73fa4666cfeb3c0f4ef272f_big_gallery.jpeg,Normal
+../data/processed/Normal/bce1df936f7db53462baa7f387ba6d_big_gallery.jpeg,Normal
+../data/processed/Schwannoma/5892d00791986b7800c90d94dd2b7a2aa559100e544aa2ec7abb72dc26ff573b_big_gallery.jpeg,Schwannoma
+../data/processed/Carcinoma/PFDN.jpeg,Carcinoma
+../data/processed/Oligodendroglioma/ad9ca52af91afc7a2c82f0adfcc175_big_gallery.jpeg,Oligodendroglioma
+../data/processed/Ependimoma/aug_0017.jpg,Ependimoma
+../data/processed/Schwannoma/d9979b1f271a31566f1fab93029c87_big_gallery.jpeg,Schwannoma
+../data/processed/Ganglioglioma/aug_0155.jpg,Ganglioglioma
+../data/processed/Normal/3cf70ea945457ac42802ec7eb183f1_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/18e851456478d638929d5109489574_big_gallery.jpeg,Astrocitoma
+../data/processed/Schwannoma/a93fd9cabc0212afe32efc728abe4931ca5fabd09b37b50174745fb673a3d7ca_big_gallery.jpeg,Schwannoma
+../data/processed/Meningioma/2022-05-30 15_18_02-Meningothelial meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Neurocitoma/41883252532cc57c11f2c92dcccff5_big_gallery.jpeg,Neurocitoma
+../data/processed/Carcinoma/165._big_gallery.jpeg,Carcinoma
+../data/processed/Papiloma/2022-06-13 12_47_35-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Astrocitoma/9cd1d55e9db67b7409a0a455ce8b814364b75b5dca4c3e348ce91839b57756bb_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/2022-06-06 10_09_14-Window.jpg,Neurocitoma
+../data/processed/Meningioma/afa4f46ef4528236d04ab3ea4e3caf_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/2022-05-30 17_01_40-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Glioblastoma/b20ffe82ec2d25a576e9deaf9442a4_big_gallery.jpeg,Glioblastoma
+../data/processed/Meningioma/145bb375ed67fed60ea6e0c483e03b_big_gallery.jpg,Meningioma
+../data/processed/Carcinoma/133._big_gallery.jpeg,Carcinoma
+../data/processed/Carcinoma/147._big_gallery.jpeg,Carcinoma
+../data/processed/Ganglioglioma/aug_0166.jpg,Ganglioglioma
+../data/processed/Granuloma/aug_0043.jpg,Granuloma
+../data/processed/Glioblastoma/d9906cdd3caf9ceda279703f6a6a80e8f7bdce40d925ea2ae2693e326b1be90e_big_gallery.jpeg,Glioblastoma
+../data/processed/Normal/2022-06-10 17_13_40-Normal MRI head - 3-years-old _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Granuloma/459d57445d4517c7efb47d6a0641de_big_gallery.jpeg,Granuloma
+../data/processed/Germinoma/aug_0015.jpg,Germinoma
+../data/processed/Tuberculoma/3388463411b7554d461d99f96680cd_big_gallery.jpeg,Tuberculoma
+../data/processed/Ependimoma/411c8eab1eaa49e153b6ecfab86a9b_big_gallery.jpeg,Ependimoma
+../data/processed/Tuberculoma/aug_0067.jpg,Tuberculoma
+../data/processed/Schwannoma/b610a4b85080ce2eaf2e452b7af2498f112db566a756120b5ca4ecfdd42bde4e_big_gallery.jpeg,Schwannoma
+../data/processed/Meningioma/2022-05-30 13_21_20-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/b4e127ec8590ad8d182d49fad21f97_big_gallery.jpeg,Meningioma
+../data/processed/Astrocitoma/IM0012_big_gallery.jpeg,Astrocitoma
+../data/processed/Normal/ff246a27340a9879e5a8fa4726e205_big_gallery.jpeg,Normal
+../data/processed/Astrocitoma/5b7d40b6cfe6d1a2e26df5aa4f2271_big_gallery.jpeg,Astrocitoma
+../data/processed/Astrocitoma/f1f6b08cf4b29a76414ae74fd4d67d_big_gallery.jpeg,Astrocitoma
+../data/processed/Ependimoma/9e44d82b4c33d64c8df1a7336c9b63_big_gallery.jpeg,Ependimoma
+../data/processed/Neurocitoma/aae7a61575b06c03ee54303ccc1a82_big_gallery.jpg,Neurocitoma
+../data/processed/Papiloma/6df9ee3ba7661fe6f102465738494f_big_gallery.jpeg,Papiloma
+../data/processed/Germinoma/937665ab1248c1e81453e2f6de546d_big_gallery.jpeg,Germinoma
+../data/processed/Ependimoma/6191d7def3e6d0b9f5e63015482022_big_gallery.jpeg,Ependimoma
+../data/processed/Meningioma/d289d6bf172b9f67a83b71b3fd5e7e_big_gallery.jpeg,Meningioma
+../data/processed/Normal/2022-06-13 09_38_13-Normal MRI brain _ Radiology Case _ Radiopaedia.org.jpg,Normal
+../data/processed/Schwannoma/ea6d1d100549ab75d274558bb2b897_big_gallery.jpeg,Schwannoma
+../data/processed/Astrocitoma/IMG-0001-00004_big_gallery.jpeg,Astrocitoma
+../data/processed/Normal/f7ef829a540e787a101244493f24cc_big_gallery.jpeg,Normal
+../data/processed/Glioblastoma/7a0a225fe4b805dc7d363006a283f7_big_gallery.jpeg,Glioblastoma
+../data/processed/Astrocitoma/d53e5edfd6b5b101a11a70257b70df_big_gallery.jpeg,Astrocitoma
+../data/processed/Neurocitoma/116._big_gallery.jpeg,Neurocitoma
+../data/processed/Glioblastoma/0a84ca3822a989c1eadbb82c9577fbe53f0168ab25dbf0f5489a359d136ad3c9_big_gallery.jpeg,Glioblastoma
+../data/processed/Carcinoma/89._big_gallery.jpeg,Carcinoma
+../data/processed/Meduloblastoma/aug_0055.jpg,Meduloblastoma
+../data/processed/Meningioma/2022-05-30 15_43_30-Atypical meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Ependimoma/57a73d21e12fef21a1a68910dc7c0d_big_gallery.jpeg,Ependimoma
+../data/processed/Tuberculoma/aug_0075.jpg,Tuberculoma
+../data/processed/Meningioma/2022-05-31 15_34_45-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Granuloma/69ba2c7c6fe625ebe6399a1225066e_big_gallery.jpeg,Granuloma
+../data/processed/Meduloblastoma/aug_0012.jpg,Meduloblastoma
+../data/processed/Neurocitoma/66f4ae4d0c12bc77472f3062c5687498c7d6ff9221483809f2c0f86560c5996e_big_gallery.jpeg,Neurocitoma
+../data/processed/Germinoma/2022-06-10 13_56_43-Pineal germinoma _ Radiology Case _ Radiopaedia.org.jpg,Germinoma
+../data/processed/Papiloma/2022-06-13 12_51_43-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Meningioma/8964ba704d9084d3227ef0988105fc_big_gallery.jpg,Meningioma
+../data/processed/Schwannoma/d90d1ed89c31aa13e62cad79fc3ffaadd7b3b13e3f8bf953ea6bdb5493b4e3d4_big_gallery.jpeg,Schwannoma
+../data/processed/Ganglioglioma/1.2.840.113619.2.80.3040119935.32584.1613839126.8_big_gallery.jpeg,Ganglioglioma
+../data/processed/Meningioma/005_big_gallery.jpeg,Meningioma
+../data/processed/Meningioma/2022-05-30 15_31_55-Meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/8d5b718fa418d9c6a3cbe92dec743d5c99e3e065fdc286c5c1610f4fde2bab61_big_gallery (1).jpeg,Meningioma
+../data/processed/Normal/7a9ab16bbaa0a43663aa64c5433ebd_big_gallery.jpeg,Normal
+../data/processed/Tuberculoma/94._big_gallery.jpeg,Tuberculoma
+../data/processed/Carcinoma/166._big_gallery.jpeg,Carcinoma
+../data/processed/Papiloma/2022-06-13 12_39_59-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Neurocitoma/a5499bf8ec8dee529db20b3b375aae8f8fe1039ae8017363710409749eefb0f6_big_gallery.jpeg,Neurocitoma
+../data/processed/Papiloma/2022-06-13 12_51_58-Choroid plexus papilloma _ Radiology Case _ Radiopaedia.org.jpg,Papiloma
+../data/processed/Neurocitoma/T1_AX_108_big_gallery.jpeg,Neurocitoma
+../data/processed/Schwannoma/99_big_gallery.jpeg,Schwannoma
+../data/processed/Neurocitoma/29812d600d221c81bd400b32d0b698_big_gallery.jpeg,Neurocitoma
+../data/processed/Normal/ceeb67c5d898bad6791dd001614689_big_gallery.jpeg,Normal
+../data/processed/Neurocitoma/a36d82c36900750ffcf6a9cdd0cb48_big_gallery.jpeg,Neurocitoma
+../data/processed/Ganglioglioma/f01e0ce9ed3e7aef6315353830c3c1_big_gallery.jpg,Ganglioglioma
+../data/processed/Tuberculoma/aug_0003.jpg,Tuberculoma
+../data/processed/Meningioma/2022-05-30 17_07_13-Intraventricular meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Meningioma/2022-05-30 15_36_09-Suprasellar meningioma _ Radiology Case _ Radiopaedia.org - Opera.jpg,Meningioma
+../data/processed/Astrocitoma/6578ec37b59622fdde0361c04d6a99_big_gallery.jpg,Astrocitoma
